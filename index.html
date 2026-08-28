@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A clean, responsive browser chess game." />
+  <title>Chess Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">BROWSER CHESS</p>
+        <h1>Chess Game</h1>
+      </div>
+      <div class="status-wrap">
+        <span id="turnBadge" class="turn-badge">White to move</span>
+        <span id="gameStatus" class="game-status">Make your move.</span>
+      </div>
+    </header>
+
+    <section class="game-layout">
+      <div class="board-wrap">
+        <div id="board" class="board" role="grid" aria-label="Chess board"></div>
+      </div>
+
+      <aside class="panel">
+        <div class="panel-actions">
+          <button id="newGame" class="primary">New Game</button>
+          <button id="undoMove" class="secondary">Undo</button>
+          <button id="flipBoard" class="secondary">Flip Board</button>
+        </div>
+
+        <div class="card">
+          <div class="card-heading">
+            <h2>Moves</h2>
+            <span id="moveCount">0 moves</span>
+          </div>
+          <div id="moveList" class="move-list" aria-live="polite"></div>
+        </div>
+
+        <div class="card rules">
+          <h2>How to play</h2>
+          <p>Click a piece, then click a highlighted square to move it.</p>
+          <p>Legal chess rules include check, checkmate, castling, en passant, and promotion.</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>Local two-player chess — no account required.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
